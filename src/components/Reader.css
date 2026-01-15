@@ -1,0 +1,105 @@
+.reader {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #000;
+  color: #fff;
+  position: relative;
+}
+
+.exit-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 50%;
+  color: white;
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.exit-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.reader-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  position: relative;
+}
+
+.completion-message {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.95);
+  text-align: center;
+  gap: 16px;
+}
+
+.completion-message h2 {
+  font-size: 32px;
+  margin: 0;
+  color: #ff0000;
+}
+
+.completion-message p {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.restart-btn {
+  margin-top: 16px;
+  padding: 12px 32px;
+  background: #ff0000;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.restart-btn:hover {
+  background: #cc0000;
+}
+
+.shortcuts-hint {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 12px 20px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.3);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  flex-wrap: wrap;
+}
+
+.shortcuts-hint span {
+  white-space: nowrap;
+}
+
+/* Fullscreen mode adjustments */
+.reader:fullscreen {
+  padding: 0;
+}
+
+.reader:fullscreen .reader-content {
+  flex: 1;
+}
+
+.reader:fullscreen .shortcuts-hint {
+  display: none;
+}
